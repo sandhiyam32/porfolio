@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Sandhiya — Portfolio</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:ital@0;1&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">M.<em>Sandhiya</em></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#Internship">Internship</a></li>
+      <li><a href="#portfolio">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home">
+    <canvas id="waveCanvas"></canvas>
+    <div class="hero-neon-overlay"></div>
+    <div class="aurora aurora1"></div>
+    <div class="aurora aurora2"></div>
+    <div class="aurora aurora3"></div>
+    <div class="scanline"></div>
+    <div class="deco-letter">S</div>
+
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to Opportunities
+      </div>
+      <h1 class="hero-name">M.</h1>
+      <p class="hero-surname">Sandhiya</p>
+      <div class="hero-role">
+        <span class="role-dot"></span>
+        <span class="tw-text" id="tw"></span><span style="color:var(--neon);opacity:.5">_</span>
+      </div>
+      <p class="hero-bio">Currently pursuing my MCA, I'm passionate about building things for the web. Proficient in
+        HTML, CSS, Python, Java, MySQL, and MongoDB — actively crafting projects to launch my IT career.</p>
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn-primary"><i class="fas fa-eye"></i> View Projects</a>
+        <a href="https://drive.google.com/file/d/1cNFqa-a3WlQUIzFmeVK-aVQWOb2_6o1e/view?usp=drivesdk" target="_blank"
+          class="btn-ghost"><i class="fas fa-download"></i> Resume</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <div class="chip chip1"><i class="fab fa-python"></i> Python</div>
+        <div class="chip chip2"><i class="fab fa-html5"></i> HTML / CSS</div>
+        <div class="chip chip3"><i class="fab fa-java"></i> Java</div>
+        <div class="photo-hexbg2"></div>
+        <div class="photo-hexbg"></div>
+        <div class="corner-spark cs-tl"></div>
+        <div class="corner-spark cs-tr"></div>
+        <div class="corner-spark cs-bl"></div>
+        <div class="corner-spark cs-br"></div>
+        <img src="https://drive.google.com/thumbnail?id=1OgmvbG5eD8W-ImwiqaR6PaTaAL7PhMf0&sz=w800" alt="M. Sandhiya"
+          class="photo-img" id="heroImg"
+          onerror="this.style.display='none';document.getElementById('heroFallback').style.display='flex';">
+        <div class="photo-fallback" id="heroFallback" style="display:none;"><i class="fas fa-user"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-wrap">
+      <div class="about-text reveal">
+        <p class="s-label">Who I Am</p>
+        <h2 class="s-title">About <strong>Me</strong></h2>
+        <div class="s-rule"></div>
+        <p>I'm M. Sandhiya, a postgraduate MCA student with a genuine love for web development and programming. From
+          writing my first HTML page to building functional Python applications, I enjoy turning ideas into working
+          software.</p>
+        <p>I have foundational knowledge in front-end technologies, object-oriented programming, and database management
+          — continuously growing through hands-on projects and self-study.</p>
+        <div class="about-objective">
+          <strong>Career Objective</strong>
+          To launch a career in the IT industry where I can apply my technical skills, learn continuously, and grow as a
+          developer while contributing to meaningful projects.
+        </div>
+      </div>
+      <div class="about-sidebar reveal">
+        <div class="info-row">
+          <div class="info-row-label">Name</div>
+          <div class="info-row-value">M. Sandhiya</div>
+        </div>
+        <div class="info-row">
+          <div class="info-row-label">Degree</div>
+          <div class="info-row-value">MCA (Pursuing)</div>
+        </div>
+        <div class="info-row">
+          <div class="info-row-label">College</div>
+          <div class="info-row-value">Bishop Heber College, Trichy</div>
+        </div>
+        <div class="info-row">
+          <div class="info-row-label">Focus</div>
+          <div class="info-row-value">Web Development & Programming</div>
+        </div>
+        <div class="info-row">
+          <div class="info-row-label">Status</div>
+          <div class="info-row-value" style="color:var(--neon-bright);text-shadow:0 0 10px var(--neon-glow);">Open to
+            Opportunities</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="edu-wrap">
+      <div class="reveal">
+        <p class="s-label">Academic Background</p>
+        <h2 class="s-title">Edu<strong>cation</strong></h2>
+        <div class="s-rule"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal-l">
+          <div class="edu-card-top"></div>
+          <div class="edu-num">01</div>
+          <div class="edu-level">Postgraduate</div>
+          <div class="edu-degree">Master of Computer Applications (MCA)</div>
+          <div class="edu-school">Bishop Heber College, Tiruchirappalli</div>
+          <div class="edu-year">2025 – Present</div>
+          <div class="edu-detail">Currently Pursuing · Web Dev & Programming</div>
+        </div>
+        <div class="edu-card reveal-r">
+          <div class="edu-card-top"></div>
+          <div class="edu-num">02</div>
+          <div class="edu-level">Undergraduate</div>
+          <div class="edu-degree">Bachelor's Degree (UG)</div>
+          <div class="edu-school">SeethaLakshmi Ramaswamy College</div>
+          <div class="edu-year">2022 – 2025</div>
+          <div class="edu-detail">Graduated with 70%</div>
+        </div>
+        <div class="edu-card reveal-l">
+          <div class="edu-card-top"></div>
+          <div class="edu-num">03</div>
+          <div class="edu-level">Higher Secondary</div>
+          <div class="edu-degree">12th Standard (HSC)</div>
+          <div class="edu-school">Methodist Girls Higher Secondary School</div>
+          <div class="edu-year">2021 – 2022</div>
+          <div class="edu-detail">State Board</div>
+        </div>
+        <div class="edu-card reveal-r">
+          <div class="edu-card-top"></div>
+          <div class="edu-num">04</div>
+          <div class="edu-level">Secondary Education</div>
+          <div class="edu-degree">10th Standard (SSLC)</div>
+          <div class="edu-school">Methodist Girls Higher Secondary School</div>
+          <div class="edu-year">2019 – 2020</div>
+          <div class="edu-detail">State Board</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="skills-wrap">
+      <div class="reveal">
+        <p class="s-label">What I Know</p>
+        <h2 class="s-title">My <strong>Skills</strong></h2>
+        <div class="s-rule"></div>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-cell si-html">
+          <div class="skill-icon"><i class="fab fa-html5"></i></div>
+          <div class="skill-label">HTML5</div>
+          <div class="skill-sub">Markup Language</div>
+        </div>
+        <div class="skill-cell si-css">
+          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+          <div class="skill-label">CSS3</div>
+          <div class="skill-sub">Styling & Layout</div>
+        </div>
+        <div class="skill-cell si-py">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <div class="skill-label">Python</div>
+          <div class="skill-sub">Programming</div>
+        </div>
+        <div class="skill-cell si-java">
+          <div class="skill-icon"><i class="fab fa-java"></i></div>
+          <div class="skill-label">Java</div>
+          <div class="skill-sub">OOP Language</div>
+        </div>
+        <div class="skill-cell si-mysql">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <div class="skill-label">MySQL</div>
+          <div class="skill-sub">Relational Database</div>
+        </div>
+        <div class="skill-cell si-mongo">
+          <div class="skill-icon"><i class="fas fa-leaf"></i></div>
+          <div class="skill-label">MongoDB</div>
+          <div class="skill-sub">NoSQL Database</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERNSHIP -->
+  <section id="Internship">
+    <div class="intern-wrap">
+      <div class="reveal">
+        <p class="s-label">Experience</p>
+        <h2 class="s-title">Intern<strong>ship</strong></h2>
+        <div class="s-rule"></div>
+      </div>
+      <div class="intern-grid">
+        <div class="intern-card reveal-l">
+          <div class="intern-num">01</div>
+          <div class="intern-icon"><i class="fas fa-terminal"></i></div>
+          <div class="intern-title">Data Mining</div>
+          <p class="intern-desc">Data Mining | GR-Soft Tech (5 Days) — Learned the basics of data mining and how to
+            analyze data for useful insights.</p>
+          <a href="https://drive.google.com/file/d/1PRlDhNFSa-mTzgQWj1IprY-EEkmorLh3/view" class="intern-link"
+            target="_blank"><i class="fas fa-arrow-up-right-from-square"></i>
+            View Certificate</a>
+        </div>
+        <div class="intern-card reveal-r">
+          <div class="intern-num">02</div>
+          <div class="intern-icon"><i class="fas fa-layer-group"></i></div>
+          <div class="intern-title">Full Stack</div>
+          <p class="intern-desc">During my internship at VDart Technologies Pvt. Ltd., I worked on full-stack web
+            development using Django, React.js, and SQLite.
+            I developed responsive user interfaces, built REST APIs, implemented authentication systems, and managed
+            database operations.
+            The experience strengthened my skills in web application development, problem-solving, version control with
+            Git/GitHub, and teamwork.</p>
+          <a href="https://drive.google.com/file/d/1-3mY0pptV1OSzgXZvATjSdPN7w7yz-GW/view?usp=drivesdk"
+            class="intern-link" target="_blank"><i class="fas fa-arrow-up-right-from-square"></i> View
+            Certificate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="portfolio">
+    <div class="proj-wrap">
+      <div class="reveal">
+        <p class="s-label">My Work</p>
+        <h2 class="s-title">Featured <strong>Projects</strong></h2>
+        <div class="s-rule"></div>
+      </div>
+
+      <div class="proj-grid-cards">
+
+        <!-- Card 01 -->
+        <div class="proj-card reveal">
+          <div class="proj-visual">
+            <div class="proj-grid"></div>
+            <div class="proj-glow"></div>
+            <div class="proj-visual-icon"><i class="fas fa-bell"></i></div>
+            <div class="proj-visual-index">01</div>
+            <div class="proj-visual-label">Daily Management <br> System</div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-tag">✦ Featured</span>
+            <h3 class="proj-title">Daily Management System</h3>
+            <p class="proj-desc">Task Management Application (Academic Project) – Developed a web-based task management
+              application
+              to help users organize daily tasks and important reminders. Implemented features such as task creation,
+              updating, deletion, due-date tracking, and reminder notifications. Utilized database integration to store
+              and manage user tasks efficiently while improving skills in full-stack development, problem-solving, and
+              software design.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">HTML</span>
+              <span class="tech-pill">CSS</span>
+              <span class="tech-pill">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 02 — add your next project here -->
+        <div class="proj-card reveal">
+          <div class="proj-visual">
+            <div class="proj-grid"></div>
+            <div class="proj-glow"></div>
+            <div class="proj-visual-icon"><i class="fas fa-code"></i></div>
+            <div class="proj-visual-index">02</div>
+            <div class="proj-visual-label">Carbon Footprint<br> Platform</div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-tag">✦ Project</span>
+            <h3 class="proj-title">Carbon Footprint Platform</h3>
+            <p class="proj-desc">Carbon Footprint Awareness Platform is a web application that helps users calculate,
+              track, and reduce
+              their carbon emissions based on daily activities. It provides personalized insights, sustainability tips,
+              and visual dashboards to encourage eco-friendly lifestyle choices.</p>
+            <div class="tech-row">
+             <span class="tech-pill">Reactjs</span>
+              <span class="tech-pill">Django</span>
+              <span class="tech-pill">SQLite</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card reveal">
+          <div class="proj-visual">
+            <div class="proj-grid"></div>
+            <div class="proj-glow"></div>
+            <div class="proj-visual-icon"><i class="fas fa-code"></i></div>
+            <div class="proj-visual-index">02</div>
+            <div class="proj-visual-label">Intership project</div>
+          </div>
+          <div class="proj-content">
+            <span class="proj-tag">✦ Project</span>
+            <h3 class="proj-title">College ERP System</h3>
+            <p class="proj-desc">College ERP System is a web-based application designed to manage student records,
+              attendance, courses, and academic information efficiently. My contribution included developing
+              user interfaces, implementing backend functionalities, integrating databases, and testing system features
+              to ensure smooth operation. The project improved my skills in full-stack development, problem-solving, and
+              database management.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Reactjs</span>
+              <span class="tech-pill">Django</span>
+              <span class="tech-pill">SQLite</span>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="cert-wrap">
+      <div class="reveal">
+        <p class="s-label">Credentials</p>
+        <h2 class="s-title">Certifi<strong>cations</strong></h2>
+        <div class="s-rule"></div>
+        <p class="cert-sub">Courses and certifications completed during my academic journey.</p>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card ci-py reveal">
+          <div class="cert-stripe"></div>
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <div class="cert-code">Python</div>
+          <div class="cert-name">Python Programming Fundamentals — Microsoft</div>
+          <div class="cert-issuer">Coursera</div>
+          <div class="cert-year">2025</div>
+          <a href="https://www.coursera.org/account/accomplishments/verify/2S65HRY37N4V" class="cert-btn"
+            target="_blank"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+        </div>
+        <div class="cert-card ci-web reveal">
+          <div class="cert-stripe"></div>
+          <div class="cert-icon"><i class="fas fa-robot"></i></div>
+          <div class="cert-code">AI & GenAI</div>
+          <div class="cert-name">AI & GenAI @ Work Certificate Program</div>
+          <div class="cert-issuer">HCLTech</div>
+          <div class="cert-year">2024</div>
+          <a href="https://drive.google.com/file/d/1uRUsVzDCfL3IjZgibRl5BlNyUYm_FB2h/view?usp=drivesdk" class="cert-btn"
+            target="_blank"><i class="fas fa-arrow-up-right-from-square"></i> View</a>
+        </div>
+        <div class="cert-card ci-db reveal">
+          <div class="cert-stripe"></div>
+          <div class="cert-icon"><i class="fas fa-database"></i></div>
+          <div class="cert-code">IT Diploma</div>
+          <div class="cert-name">Diploma in Information Technology</div>
+          <div class="cert-issuer">Infoschool</div>
+          <div class="cert-year">2022 – 2025</div>
+          <a href="https://drive.google.com/file/d/18kAd0XiQeM3XWdEnJQsPl52SQEKup2fb/view?usp=drivesdk" class="cert-btn"
+            target="_blank"><i class="fas fa-arrow-up-right-from-square"></i>
+            View</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrap">
+      <div class="reveal">
+        <p class="s-label">Get In Touch</p>
+        <h2 class="s-title">Let's <strong>Connect</strong></h2>
+        <div class="s-rule" style="margin:0 auto 2rem;"></div>
+        <p class="contact-intro">Feel free to reach out for collaboration, internship opportunities, or just a friendly
+          hello.</p>
+      </div>
+      <div class="contact-row reveal">
+        <a href="mailto:msandhiya4242@gmail.com" class="contact-card cc-email">
+          <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+          <span class="contact-card-label">Email</span>
+        </a>
+        <a href="https://www.linkedin.com/in/sandhiya-m-32298b340/" target="_blank" class="contact-card cc-linkedin">
+          <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+          <span class="contact-card-label">LinkedIn</span>
+        </a>
+        <a href="https://github.com/sandhiyam32" target="_blank" class="contact-card cc-github">
+          <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+          <span class="contact-card-label">GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <center><span>Designed & Built by <span>M.Sandhiya</span> © 2026</span></center>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
